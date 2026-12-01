@@ -4,7 +4,9 @@
     "config:recommended"
   ],
   "recreateWhen": "never",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "schedule": [
     "before 9am on monday"
   ],

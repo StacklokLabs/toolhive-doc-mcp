@@ -2872,7 +2872,7 @@ requires-dist = [
     { name = "lxml", specifier = ">=6.1.3" },
     { name = "markdown-it-py", specifier = ">=4.3.0" },
     { name = "mcp", extras = ["cli"], specifier = ">=2.3.0" },
-    { name = "mdit-py-plugins", specifier = ">=0.6.1" },
+    { name = "mdit-py-plugins", specifier = ">=0.7.0" },
     { name = "opentelemetry-api", specifier = ">=1.45.2" },
     { name = "opentelemetry-exporter-otlp-proto-grpc", specifier = ">=1.45.2" },
     { name = "opentelemetry-exporter-otlp-proto-http", specifier = ">=1.45.2" },

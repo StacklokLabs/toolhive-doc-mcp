@@ -23,7 +23,7 @@ dependencies = [
     "opentelemetry-instrumentation-httpx>=0.49b2",
     "python-dotenv>=1.2.4",
     "apscheduler>=3.11.3",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "lxml>=6.1.3",
 ]
 
